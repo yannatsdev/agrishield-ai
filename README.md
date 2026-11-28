@@ -4,7 +4,7 @@
 
 AgriShield AI helps farmers detect crop diseases early, monitor their fields in real time, and get practical advice — including offline, and by voice in local languages.
 
-> Status: clean rebuild, in progress. This repository is being rebuilt from scratch so it is easy to contribute to, review, and reuse. It does not yet contain the full application code.
+> Status: clean rebuild, in progress. This repository is being rebuilt from scratch so it is easy to contribute to, review, and reuse. The first working code is the backend skeleton in `backend/` — the Flutter app and the Arduino sketch are next (see `docs/ROADMAP.md`).
 
 ## What it is
 
@@ -22,9 +22,19 @@ AgriShield AI was first built as a Hackathon IA 2024 project — see the origina
 
 ## Quick start
 
-> Coming soon — the first working code will land in `app/` (Flutter), `backend/` (Flask), and `arduino/` as it is rebuilt and tested.
+The first working code is here: the backend skeleton in `backend/`
+(Flask API, SQLite storage, 8 smoke tests). The Flutter app and the
+Arduino sketch are next — see [`docs/ROADMAP.md`](docs/ROADMAP.md).
 
-Until then, you can help by:
+```bash
+cd backend
+python -m venv .venv
+.venv/bin/pip install -r requirements.txt
+.venv/bin/python app.py
+# listening on http://127.0.0.1:5000 — see backend/README.md for curl examples
+```
+
+Until the app and device code land, you can help by:
 
 1. Reading [`ARCHITECTURE.md`](ARCHITECTURE.md)
 2. Opening an issue for a missing piece (see `.github/ISSUE_TEMPLATE/`)
